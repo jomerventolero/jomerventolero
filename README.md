@@ -5,15 +5,13 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=jomerventolero" alt="jomerventolero" /></a> </p>
 
-- 🔭 I’m currently working on [Case Wise Ph](https://case-wise.vercel.app/)
-
-- 🤝 I’m looking for help with [Case Wise Ph](https://case-wise.vercel.app/)
+- 🔭 I’m currently working on [SignLokal](https://signlokal.com/)
 
 - 👨‍💻 All of my projects are available at [jomerventolero.site](jomerventolero.site)
 
 - 📝 I regularly write articles on [https://dev.to/augustin_ven](https://dev.to/augustin_ven)
 
-- 📫 How to reach me **me@jomerventolero.site**
+- 📫 How to reach me **jomer.ventolero@citc-ph.com**
 
 ### Blogs posts
 <!-- BLOG-POST-LIST:START -->
